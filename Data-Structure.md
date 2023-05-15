@@ -67,8 +67,34 @@ Here is the json structure of our data:
   ]
 }
 ```
-```javascript
-console.log("Hola madera")
+### Respuesta a login
+```json
+{
+	"message": "Loggeado correctamente",
+	"body": {
+		"name": "erick campos emerson",
+		"rol": "user",
+		"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOiI2NDYxNjg1ZDk1NjY4ZjA3NGYwNzZjNzciLCJpYXQiOjE2ODQxMTY1OTIsImV4cCI6MTY4NDEzMDk5Mn0.Mgb5aFIrkousITqxThVcMXV0MxFiod9b8mTqKZEwbDU",
+		"trajectory": [
+			{
+				"_id": "6461685d95668f074f076c7a",
+				"studentId": "6461685d95668f074f076c77",
+				"stage": "profile",
+				"steps": [],
+				"__v": 0
+			},
+			{
+				"_id": "6461685d95668f074f076c7b",
+				"studentId": "6461685d95668f074f076c77",
+				"stage": "proyecto_de_grado",
+				"steps": [
+					20
+				],
+				"__v": 10
+			}
+		]
+	}
+}
 ```
 
 
